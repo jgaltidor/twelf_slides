@@ -11,6 +11,8 @@ The slides depend on two sibling repositories, and must stay consistent with the
 - [typetheory_paper](https://github.com/jgaltidor/typetheory_paper): the tutorial paper. **Where the slides and the paper differ, the paper is authoritative.**
 - [twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial): the Twelf code the slides quote. Code, names (e.g. `of/nat`, `E1~>E1'`), file/line locations in error messages (e.g. `preservation.elf:98.8`), and Twelf output on the slides should match what current Twelf prints when run on that code. The slides also link to paths in that repo (e.g. `exercises/numsubtype`).
 
+The README's "The tutorial and its repositories" table appears, word for word except for the "(this repository)" marker, in the READMEs of all three of typetheory_paper, typetheory_slides, and twelf_slides; the twelf_tutorial README has a matching map at its top. If the repos, PDF URLs, or the paper's section numbers (Twelf is section 7) change, update all four.
+
 ## Building
 
 ```sh
