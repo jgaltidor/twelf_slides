@@ -90,7 +90,7 @@ jobs:
         run: |
           gh release download -R "$GITHUB_REPOSITORY" -p twelf_slides.pdf -D site
           printf '<!doctype html>\n<meta charset="utf-8">\n<title>twelf_slides.pdf</title>\n<meta http-equiv="refresh" content="0; url=twelf_slides.pdf">\n<a href="twelf_slides.pdf">twelf_slides.pdf</a>\n' > site/index.html
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf  # v5.0.1
         with:
           path: site
       - id: deploy
